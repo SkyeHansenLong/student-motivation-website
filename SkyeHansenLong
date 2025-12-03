@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Developing Student Motivation in the Classroom</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="A resource for educators on developing student motivation through basic needs, sociocultural and cognitive factors, teacher attributes, and home–school partnerships."
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div>
+        <h1>Developing Student Motivation in the Classroom</h1>
+        <p class="subtitle">
+          A resource for educators supporting diverse learners
+        </p>
+        <p class="byline">
+          By: Skye Hansen Long – Resource Aide &amp; Future EC/SE Educator
+        </p>
+      </div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#basic-needs">Basic Needs</a>
+        <a href="#sociocultural">Sociocultural &amp; Cognitive</a>
+        <a href="#teacher-attributes">Teacher Attributes</a>
+        <a href="#strategies">Strategies</a>
+        <a href="#references">References</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Intro Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="verse">
+            “Speak up for those who cannot speak for themselves.” – Proverbs 31:8
+          </p>
+          <p>
+            Motivation is not something we <em>give</em> students – it is
+            something we <em>ignite</em> within them. As educators, especially
+            those preparing to serve students with diverse developmental needs,
+            understanding the “why” behind student engagement is essential.
+            Motivation grows when students feel safe, capable, and connected.
+            Our beliefs and behaviors as educators can lift students toward
+            success – or unintentionally hold them back.
+          </p>
+          <p>
+            This site brings together research-backed ideas to help you nurture
+            student motivation intentionally, compassionately, and effectively.
+          </p>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <h2>Key Focus Areas</h2>
+          <ul>
+            <li>Meeting students’ basic human needs</li>
+            <li>Understanding sociocultural &amp; cognitive factors</li>
+            <li>Using teacher attributes that inspire motivation</li>
+            <li>Partnering with families to extend engagement</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Basic Needs -->
+    <section id="basic-needs" class="strip strip-sunshine">
+      <div class="container">
+        <h2>1. Meeting Students’ Basic Human Needs</h2>
+        <p>
+          Developing strong student motivation begins with understanding the
+          foundational needs that all learners bring into the classroom. Teachers
+          preparing to work with students who have diverse developmental,
+          academic, and sociocultural backgrounds must be intentional about how
+          they cultivate motivation. According to Ormrod, Anderman, and Anderman
+          (2024), three basic human needs must be met for students to develop
+          intrinsic motivation: autonomy, competence, and relatedness. When
+          teachers meet these needs consistently, students feel empowered,
+          capable, and connected – three conditions that dramatically increase
+          engagement and persistence.
+        </p>
+
+        <div class="grid-2">
+          <div>
+            <h3>Three Core Needs</h3>
+            <table class="needs-table" aria-label="Basic needs and their effects">
+              <thead>
+                <tr>
+                  <th>Basic Need</th>
+                  <th>When Met</th>
+                  <th>When Not Met</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Autonomy</strong><br /><small>(choice, voice)</small></td>
+                  <td>Students feel empowered and invested in their learning.</td>
+                  <td>Students may shut down, feel controlled, act out, or disengage.</td>
+                </tr>
+                <tr>
+                  <td><strong>Competence</strong><br /><small>(belief in their ability)</small></td>
+                  <td>Builds confidence and encourages persistence through challenges.</td>
+                  <td>Can create anxiety, avoidance, or fear of failure.</td>
+                </tr>
+                <tr>
+                  <td><strong>Relatedness</strong><br /><small>(connection to others)</small></td>
+                  <td>Promotes trust, belonging, and peer support.</td>
+                  <td>May lead to isolation, withdrawal, or reluctance to participate.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>Why These Needs Matter</h3>
+            <p>
+              Autonomy supports motivation by giving students meaningful choices
+              in their learning. When students feel that their voices matter,
+              they take greater ownership of tasks and become more engaged
+              (PositivePsychology.com, n.d.). Competence grows when teachers
+              offer scaffolded instruction, clear expectations, and structured
+              opportunities for mastery, helping students develop confidence and
+              resilience (Ormrod et al., 2024). Relatedness is nurtured through
+              caring relationships, inclusive routines, and classroom
+              communities where every learner feels seen and valued.
+            </p>
+            <p>
+              When autonomy, competence, and relatedness are intentionally
+              prioritized, students feel supported and intrinsically motivated to
+              succeed (TED, 2021).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Sociocultural & Cognitive Factors -->
+    <section id="sociocultural" class="strip strip-mint">
+      <div class="container">
+        <h2>2. Sociocultural &amp; Cognitive Influences on Motivation</h2>
+        <p>
+          Beyond basic needs, student motivation is shaped by sociocultural and
+          cognitive influences that affect how learners interpret and engage
+          with classroom experiences. Students bring their languages, cultural
+          beliefs, family expectations, community norms, and prior academic
+          experiences into the learning environment. These sociocultural
+          variables directly impact how students view learning, respond to
+          feedback, and experience success (Digital Promise, n.d.; Harvard
+          Graduate School of Education, 2019).
+        </p>
+
+        <div class="grid-2">
+          <div>
+            <h3>Sociocultural Factors</h3>
+            <ul class="bullet-list">
+              <li>Home languages and communication styles</li>
+              <li>Family expectations and responsibilities</li>
+              <li>Socioeconomic stressors and access to resources</li>
+              <li>Community norms and cultural values</li>
+            </ul>
+            <p>
+              For example, students from households emphasizing collectivism may
+              be more motivated by group harmony and cooperation rather than
+              individual competition. Others may face barriers such as limited
+              access to early academic preparation, unstable schedules, or
+              caregiving roles – all of which influence engagement
+              (Digital Promise, n.d.).
+            </p>
+          </div>
+          <div>
+            <h3>Cognitive Factors</h3>
+            <ul class="bullet-list">
+              <li>Working-memory capacity</li>
+              <li>Processing speed and attention</li>
+              <li>Executive functioning skills</li>
+              <li>Developmental readiness</li>
+            </ul>
+            <p>
+              When tasks exceed a student’s cognitive load or developmental
+              stage, students may appear unmotivated even though the barrier is
+              cognitive, not behavioral (Ormrod et al., 2024). Overwhelm can
+              lead to frustration, learned helplessness, or task avoidance.
+            </p>
+          </div>
+        </div>
+
+        <h3>How Teachers Can Respond</h3>
+        <p>
+          Teachers can address these factors through culturally responsive
+          instruction, scaffolding, and explicit modeling. Integrating students’
+          lived experiences, languages, and cultures into lessons helps
+          cultivate a positive learning climate (Harvard Graduate School of
+          Education, 2019). Chunking information, using visual supports,
+          providing sentence frames, and allowing processing time reduces
+          cognitive overload and strengthens students’ sense of competence. When
+          students feel both cognitively supported and culturally affirmed,
+          their motivation and willingness to persist strengthen significantly
+          (TED, 2021).
+        </p>
+      </div>
+    </section>
+
+    <!-- Section: Teacher Attributes -->
+    <section id="teacher-attributes" class="strip strip-peach">
+      <div class="container">
+        <h2>3. Teacher Attributes That Shape Motivation</h2>
+        <p>
+          Teacher beliefs and behaviors play a critical role in shaping student
+          motivation. Educators who hold high expectations demonstrate genuine
+          belief in their students’ capabilities. These teachers model
+          enthusiasm, use engaging instructional strategies, and acknowledge
+          effort – all of which promote intrinsic motivation (Ormrod et al.,
+          2024; PositivePsychology.com, n.d.).
+        </p>
+
+        <div class="grid-2">
+          <div>
+            <h3>Attributes That Promote Motivation</h3>
+            <ul class="bullet-list">
+              <li>
+                <strong>High, compassionate expectations</strong><br />
+                Communicating, “I know you can do this, and I’m here to help,”
+                builds trust and persistence.
+              </li>
+              <li>
+                <strong>Engaging, relevant instruction</strong><br />
+                Using hands-on activities, real-world examples, and student
+                choice builds ownership and curiosity.
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3>Attributes That May Hinder Motivation</h3>
+            <ul class="bullet-list">
+              <li>
+                <strong>Low expectations or deficit-based language</strong><br />
+                Subtle messages that a student “can’t” do something can reduce
+                self-efficacy and engagement (Harvard Graduate School of
+                Education, 2019).
+              </li>
+              <li>
+                <strong>One-size-fits-all instruction</strong><br />
+                Overreliance on lecture, worksheets, or rigid routines may
+                disconnect learners with diverse needs and strengths.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="pull-quote">
+          Students often rise – or fall – to the level of expectations placed
+          upon them.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section: Strategies -->
+    <section id="strategies" class="strip strip-coral">
+      <div class="container">
+        <h2>4. Practical Ways to Boost Motivation at School &amp; at Home</h2>
+        <p>
+          Motivation also strengthens when students experience meaningful
+          learning both at school and at home. Below are three research-backed
+          strategies teachers can use to support motivation and engagement
+          across environments.
+        </p>
+
+        <div class="card-grid">
+          <article class="card">
+            <h3>1. Choice-Based Learning</h3>
+            <p>
+              Offering structured choices – such as selecting topics, tools, or
+              roles during group work – increases autonomy and personal
+              investment. Even small choices (which book to read first, which
+              problem to solve) can boost ownership and motivation (Ormrod et
+              al., 2024).
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>2. Growth-Mindset Language</h3>
+            <p>
+              Using phrases like “You’re improving,” “Let’s try a new
+              strategy,” or “Mistakes help your brain grow” reinforces
+              competence, resilience, and a mastery-oriented mindset
+              (PositivePsychology.com, n.d.; TED, 2021).
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>3. Family Learning Moments</h3>
+            <p>
+              Encourage families to use brief learning conversations at home –
+              talking about a new vocabulary word at dinner, counting objects in
+              the car, or retelling a story before bed. These five-minute
+              “learning moments” strengthen relatedness and reinforce school
+              concepts (Digital Promise, n.d.).
+            </p>
+          </article>
+        </div>
+
+        <p>
+          When teachers intentionally align their beliefs, strategies, and
+          communication practices with students’ needs, motivation flourishes
+          across home and school contexts.
+        </p>
+      </div>
+    </section>
+
+    <!-- References -->
+    <section id="references" class="strip strip-cream">
+      <div class="container">
+        <h2>References</h2>
+        <ul class="references">
+          <li>
+            Digital Promise. (n.d.).
+            <em>Student motivation.</em>
+            <a href="https://digitalpromise.org/research-map/topics/student-motivation/" target="_blank" rel="noopener">
+              https://digitalpromise.org/research-map/topics/student-motivation/
+            </a>
+          </li>
+          <li>
+            Harvard Graduate School of Education. (2019).
+            <em>Unlocking the science of motivation.</em>
+            <a href="https://www.gse.harvard.edu/ideas/usable-knowledge/19/03/unlocking-science-motivation" target="_blank" rel="noopener">
+              https://www.gse.harvard.edu/ideas/usable-knowledge/19/03/unlocking-science-motivation
+            </a>
+          </li>
+          <li>
+            Ormrod, J. E., Anderman, E. M., &amp; Anderman, L. H. (2024).
+            <em>Educational psychology: Developing learners</em> (11th ed.).
+            Pearson.
+          </li>
+          <li>
+            PositivePsychology.com. (n.d.).
+            <em>How to motivate students.</em>
+            <a href="https://positivepsychology.com/how-to-motivate-students/" target="_blank" rel="noopener">
+              https://positivepsychology.com/how-to-motivate-students/
+            </a>
+          </li>
+          <li>
+            TED. (2021).
+            <em>The science of motivation</em> [Video].
+            YouTube.
+            <a href="https://www.youtube.com/watch?v=aQwUfVIBdfk" target="_blank" rel="noopener">
+              https://www.youtube.com/watch?v=aQwUfVIBdfk
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>
+        &copy; <span id="year"></span> Developing Student Motivation in the Classroom
+        &middot; Created by Skye Hansen Long
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // Set current year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
